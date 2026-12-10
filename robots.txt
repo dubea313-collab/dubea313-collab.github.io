@@ -1,0 +1,5 @@
+# Allow all crawlers to access the whole public site
+User-agent: *
+Allow: /
+
+Sitemap: https://dubea313-collab.github.io/sitemap.xml
